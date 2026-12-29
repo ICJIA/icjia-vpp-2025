@@ -280,6 +280,10 @@ class ReferenceDataGenerator {
       if (referenceText) {
         const reference = this.parseReference(referenceText);
         if (reference) {
+          // An item written in HTML names the address that works in its link;
+          // the address in its text is the one the printed plan cites.
+          const working = referenceHtml.match(/<a href="(https?:[^"]+)"/);
+          if (working) reference.url = working[1];
           this.references.set(reference.id, reference);
           this.stats.totalReferences++;
           logger.debug(`Parsed reference: ${reference.id}`);
