@@ -6,7 +6,7 @@
 /* ---- Semantic color tokens (light = :root default, dark = .dark) ---- */
 /* Source of truth: app/plugins/vuetify.js light/dark theme colors. */
 :root {
-  --color-primary: #0747a6;
+  --color-primary: #06398a;
   --color-secondary: #057a8c;
   --color-accent: #5b21b6;
   --color-success: #047857;
@@ -22,7 +22,7 @@
 }
 
 :root.dark {
-  --color-primary: #93c5fd;
+  --color-primary: #a8d1ff;
   --color-secondary: #67e8f9;
   --color-accent: #c4b5fd;
   --color-success: #6ee7b7;
@@ -223,7 +223,7 @@ a.skip-link:focus {
 /* Light-mode link overrides (higher-contrast blue) */
 :root:not(.dark) .markdown-body a:link,
 :root:not(.dark) .markdown-body a:visited {
-  color: #0747a6;
+  color: #06398a;
 }
 
 :root:not(.dark) .markdown-body a:hover,

@@ -60,8 +60,8 @@ const imgAlt = image ? `Image for ${title}` : "Illinois State Seal";
           <div class="news-date">
             <span
               class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium
-                     bg-black/10 text-black/85 border border-black/15
-                     dark:bg-white/10 dark:text-white/90 dark:border-white/20"
+                     bg-black/10 text-black border border-black/15
+                     dark:bg-white/10 dark:text-white dark:border-white/20"
             >
               <!-- Calendar icon -->
               <svg
@@ -85,12 +85,12 @@ const imgAlt = image ? `Image for ${title}` : "Illinois State Seal";
           </div>
         )}
 
-        <h2 class="text-xl font-bold leading-snug text-on-surface/95 line-clamp-2 m-0">
+        <h2 class="text-xl font-bold leading-snug text-on-surface line-clamp-2 m-0">
           {title}
         </h2>
 
         {summary && (
-          <p class="text-sm leading-relaxed text-on-surface/75 line-clamp-3 m-0">
+          <p class="text-sm leading-relaxed text-on-surface line-clamp-3 m-0">
             {summary}
           </p>
         )}
