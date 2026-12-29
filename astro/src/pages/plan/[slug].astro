@@ -109,7 +109,7 @@ const truncateText = (text: string, maxLength = 70): string => {
                     data-toc-link={h.slug}
                     class="toc-link flex min-h-[44px] items-center gap-3 rounded-md
                            pl-10 pr-3 py-1
-                           text-sm font-semibold text-on-surface/87
+                           text-sm font-semibold text-on-surface
                            no-underline transition-colors duration-150
                            hover:bg-primary/8 hover:text-on-surface"
                   >
@@ -174,7 +174,7 @@ const truncateText = (text: string, maxLength = 70): string => {
 
           if (isActive) {
             el.classList.add("text-primary", "font-bold");
-            el.classList.remove("text-on-surface/87");
+            el.classList.remove("text-on-surface");
             if (dot) {
               dot.style.backgroundColor = "#00e676";
               dot.style.transform = "scale(1.3)";
@@ -182,7 +182,7 @@ const truncateText = (text: string, maxLength = 70): string => {
             }
           } else {
             el.classList.remove("text-primary", "font-bold");
-            el.classList.add("text-on-surface/87");
+            el.classList.add("text-on-surface");
             if (dot) {
               dot.style.backgroundColor = "#1976d2";
               dot.style.transform = "";

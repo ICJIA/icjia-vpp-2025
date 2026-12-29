@@ -34,7 +34,7 @@ const learnMoreBtn = hero.buttons.find((b) => b.variant === "outlined");
         {
           hero.paragraphs.map((para, i) => (
             <p
-              class={`hero-para text-base leading-relaxed mb-6${i > 0 ? " opacity-90" : ""}`}
+              class={`hero-para text-base leading-relaxed mb-6`}
             >
               {para}
             </p>
@@ -84,7 +84,7 @@ const learnMoreBtn = hero.buttons.find((b) => b.variant === "outlined");
             style="aspect-ratio:612/792"
           />
         </a>
-        <span class="block text-center text-sm text-on-surface/70 mt-2">
+        <span class="block text-center text-sm text-on-surface mt-2">
           {hero.image.caption}
         </span>
       </div>

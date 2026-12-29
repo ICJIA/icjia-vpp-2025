@@ -59,7 +59,7 @@ const formattedDate = showDateChip ? formatDate(date!) : "";
   <div class="text-center max-w-[900px] w-full px-6 py-8">
 
     <h1
-      class="pts-title font-bold leading-[1.1] tracking-[-0.03em] text-on-surface/95
+      class="pts-title font-bold leading-[1.1] tracking-[-0.03em] text-on-surface
              text-[5rem] max-[960px]:text-[4rem] max-[768px]:text-[3rem] max-[600px]:text-[2.25rem]
              font-sans mb-6"
     >
@@ -72,8 +72,8 @@ const formattedDate = showDateChip ? formatDate(date!) : "";
           class="inline-flex items-center gap-2 px-4 py-2 rounded-full
                  text-sm font-medium
                  border
-                 bg-black/10 text-black/85 border-black/15
-                 dark:bg-white/10 dark:text-white/90 dark:border-white/20"
+                 bg-black/10 text-black border-black/15
+                 dark:bg-white/10 dark:text-white dark:border-white/20"
         >
           {/* Calendar icon — inline SVG, no icon library needed */}
           <svg
@@ -99,7 +99,7 @@ const formattedDate = showDateChip ? formatDate(date!) : "";
 
     {description && (
       <p
-        class="pts-desc text-lg leading-relaxed text-on-surface/80
+        class="pts-desc text-lg leading-relaxed text-on-surface
                max-w-[800px] mx-auto mt-4"
       >
         {description}
