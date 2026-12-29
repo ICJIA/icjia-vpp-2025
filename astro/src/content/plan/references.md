@@ -29,7 +29,7 @@ Bent-Goodley, T. B., Williams, J. H., Teasley, M. L., & Gorin, S. H. (Eds.). (20
 
 <div class="reference-item">
 
-Centers for Disease Control and Prevention [CDC]. (2019). Violence prevention fundamentals. [https://vetoviolence.cdc.gov/apps/main/prevention-information/violence-prevention-fundamentals/](https://vetoviolence.cdc.gov/apps/main/prevention-information/violence-prevention-fundamentals/)
+Centers for Disease Control and Prevention [CDC]. (2019). Violence prevention fundamentals. https://vetoviolence.cdc.gov/apps/main/prevention-information/violence-prevention-fundamentals/ (this page is no longer available; CDC offers the same material as [Violence Prevention Fundamentals (PDF)](https://vetoviolence.cdc.gov/apps/main/assets/pdf/prevention/fundamentals/DVP_VV_Prevention-Fundamentals_508c.pdf))
 
 </div>
 
