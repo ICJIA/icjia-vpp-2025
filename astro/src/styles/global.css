@@ -375,8 +375,10 @@ a.skip-link:focus {
 
 /* Long URLs used as link text are single unbreakable words: at 320px the WHO
    fact-sheet URL made the page 868px wide (WCAG 1.4.10). `anywhere` breaks a
-   link only when it cannot fit on its line, so short links are unchanged. */
-.markdown-body .reference-item a {
+   link only when it cannot fit on its line, so short links are unchanged.
+   On the whole entry, not only its links: an address that no longer works
+   is plain text, and made the page 418px wide. */
+.markdown-body .reference-item {
   overflow-wrap: anywhere;
 }
 
