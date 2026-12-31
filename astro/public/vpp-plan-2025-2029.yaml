@@ -7,15 +7,15 @@ planInfo:
   version: 2025-2029
   organization: Illinois Criminal Justice Information Authority (ICJIA)
   baseUrl: https://vpp.icjia.illinois.gov
-  generatedAt: '2026-09-16T22:16:28.681Z'
+  generatedAt: '2026-12-31T14:33:44.789Z'
   totalPages: 7
 generationStats:
   totalPages: 7
   processedPages: 7
   skippedPages: 0
-  totalContentLength: 41246
+  totalContentLength: 41489
   totalMetadataFields: 41
-  averageContentLength: 5892
+  averageContentLength: 5927
   averageMetadataFields: 5.86
 pages:
   - slug: front-cover
@@ -562,7 +562,7 @@ pages:
       ogImage: /images/og-image-vpp-2025.png
       twitterCard: summary_large_image
       showTOC: true
-    contentLength: 15386
+    contentLength: 15444
     content: >-
       import TextCenteredImage from "../../components/content/TextCenteredImage.astro";
 
@@ -776,8 +776,8 @@ pages:
 
 
       For additional resources on primary, secondary, and tertiary approaches to violence prevention, please
-      see: [Violence Education Tools
-      Online](https://vetoviolence.cdc.gov/apps/main/prevention-information/violence-prevention-fundamentals/)
+      see: [Violence Education Tools Online: Violence Prevention Fundamentals
+      (PDF)](https://vetoviolence.cdc.gov/apps/main/assets/pdf/prevention/fundamentals/DVP_VV_Prevention-Fundamentals_508c.pdf)
 
 
       ### Recommendations for violence prevention programs and services:
@@ -917,7 +917,7 @@ pages:
     metadata:
       date: '2025-07-24'
       lastModified: '2026-04-08'
-    contentLength: 5745
+    contentLength: 5930
     content: >-
       # References
 
@@ -959,8 +959,11 @@ pages:
       <div class="reference-item">
 
 
-      Centers for Disease Control and Prevention [CDC]. (2019). Violence prevention fundamentals.
-      [https://vetoviolence.cdc.gov/apps/main/prevention-information/violence-prevention-fundamentals/](https://vetoviolence.cdc.gov/apps/main/prevention-information/violence-prevention-fundamentals/)
+      <p>Centers for Disease Control and Prevention [CDC]. (2019). Violence prevention fundamentals.
+      https://vetoviolence.cdc.gov/apps/main/prevention-information/violence-prevention-fundamentals/ (this
+      page is no longer available; CDC offers the same material as <a
+      href="https://vetoviolence.cdc.gov/apps/main/assets/pdf/prevention/fundamentals/DVP_VV_Prevention-Fundamentals_508c.pdf"
+      rel="noopener noreferrer" target="_blank">Violence Prevention Fundamentals (PDF)</a>)</p>
 
 
       </div>
