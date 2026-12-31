@@ -53,7 +53,9 @@ const canonicalUrl = canonical ??
     Astro.url.pathname.replace(/\/index\.html$/, "/").replace(/\.html$/, ""),
     SITE_ORIGIN
   ).toString();
-const socialImage = ogImage ?? DEFAULT_OG_IMAGE;
+// Facebook, LinkedIn and messaging apps need the whole address: a page's own
+// `ogImage` is written as a path ("/images/…").
+const socialImage = new URL(ogImage ?? DEFAULT_OG_IMAGE, SITE_ORIGIN).toString();
 
 const ld = webPageJsonLd({
   title: pageTitle,

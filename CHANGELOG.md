@@ -53,6 +53,10 @@ This application targets **WCAG 2.1 AA compliance** and **Illinois IITAA 2.1 Sta
 
 ---
 
+## [2.3.3] - 2026-12-31 — Shared links show their picture on every page
+
+- Eight pages (Download, Highlights and the pages of the plan) gave the address of their preview picture as a path, without the site's name, so Facebook, LinkedIn and messaging apps could not load it. Every page now gives the whole address.
+
 ## [2.3.2] - 2026-09-16 — The accessibility statement uses W3C's conformance label
 
 - **"Substantially conform" is gone.** It is not a W3C term. Following the W3C Accessibility Statement Generator, the website is now described as **fully conformant** with WCAG 2.1 at Level AA — "the content fully conforms to the accessibility standard without any exceptions".
